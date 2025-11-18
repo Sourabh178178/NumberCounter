@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="top|center_horizontal"
+    android:padding="24dp"
+    android:background="#FFF7FB">
+
+    <!-- Top Heading -->
+    <TextView
+        android:id="@+id/textHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="COUNTER APPLICATION"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="80dp" />
+
+    <!-- Label -->
+    <TextView
+        android:id="@+id/textLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Counter Value"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Counter Box -->
+    <TextView
+        android:id="@+id/textCounter"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:gravity="center"
+        android:text="0"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:background="@drawable/counter_box"
+        android:layout_marginBottom="40dp" />
+
+    <!-- START button -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="220dp"
+        android:layout_height="56dp"
+        android:text="START"
+        android:textAllCaps="true"
+        android:textSize="14sp"
+        android:textColor="#7B3FE4"
+        android:background="@drawable/button_primary"
+        android:backgroundTint="@null"
+        android:foreground="@null"
+        android:defaultFocusHighlightEnabled="false"
+        android:layout_marginBottom="16dp" />
+
+    <!-- STOP button -->
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="220dp"
+        android:layout_height="56dp"
+        android:text="STOP"
+        android:textAllCaps="true"
+        android:textSize="14sp"
+        android:textColor="#B0A8B4"
+        android:background="@drawable/button_disabled"
+        android:backgroundTint="@null"
+        android:foreground="@null"
+        android:defaultFocusHighlightEnabled="false" />
+
+</LinearLayout>
